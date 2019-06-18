@@ -1,3 +1,4 @@
 - [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php)
 - [vinta/awesome-python](https://github.com/vinta/awesome-python)
 - [matiassingers/awesome-slack](https://github.com/matiassingers/awesome-slack)
+- [telegram-mtproto/awesome-telegram](https://github.com/telegram-mtproto/awesome-telegram)
